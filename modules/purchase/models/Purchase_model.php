@@ -17365,7 +17365,7 @@ class Purchase_model extends App_Model
             </p>
 
             <p>5) The "Said Developer" has floated scheme of Residential & Commercial units known as " KAUTILYA ONE-54 " (hereinafter referred to as the "Said Scheme") on the "Said Land".
-                Then, the said developer have completed all kind of construction work as per the approved plan and therefore Ahmedabad Municipal Corporation granted B.U. Permission on dated : 16/10/2025 for block A+B and B.U. Permission as under :<br><br>
+                Then, the said developer have completed all kind of construction work as per the approved plan and therefore Ahmedabad Municipal Corporation granted B.U. Permission on dated as under :<br><br>
             <table >
                 <thead>
                     <tr>
